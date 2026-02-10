@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "name": "Project Requirements and Scope",
+    "start": 1,
+    "duration": 3,
+    "color": "bg-indigo-500",
+    "deps": [],
+    "assigneeId": "dev-1",
+    "assignee": "Ava Johnson"
+  },
+  {
+    "id": 2,
+    "name": "System Architecture Design",
+    "start": 4,
+    "duration": 3,
+    "color": "bg-violet-500",
+    "deps": [1],
+    "assigneeId": "dev-2",
+    "assignee": "Noah Martinez"
+  },
+  {
+    "id": 3,
+    "name": "UI/UX Wireframes and User Flows",
+    "start": 4,
+    "duration": 4,
+    "color": "bg-fuchsia-500",
+    "deps": [1],
+    "assigneeId": "dev-3",
+    "assignee": "Mia Chen"
+  },
+  {
+    "id": 4,
+    "name": "Monorepo Setup (pnpm/turbo)",
+    "start": 7,
+    "duration": 2,
+    "color": "bg-blue-500",
+    "deps": [2],
+    "assigneeId": "dev-4",
+    "assignee": "Liam Patel"
+  },
+  {
+    "id": 9,
+    "name": "Database Selection and Schema Draft",
+    "start": 7,
+    "duration": 3,
+    "color": "bg-lime-500",
+    "deps": [2],
+    "assigneeId": "dev-1",
+    "assignee": "Ava Johnson"
+  },
+  {
+    "id": 6,
+    "name": "NestJS API Bootstrap",
+    "start": 9,
+    "duration": 2,
+    "color": "bg-cyan-500",
+    "deps": [4],
+    "assigneeId": "dev-2",
+    "assignee": "Noah Martinez"
+  },
+  {
+    "id": 7,
+    "name": "Code Quality Tooling (ESLint/Prettier/Husky)",
+    "start": 9,
+    "duration": 2,
+    "color": "bg-emerald-500",
+    "deps": [4],
+    "assigneeId": "dev-3",
+    "assignee": "Mia Chen"
+  },
+  {
+    "id": 5,
+    "name": "Next.js App Bootstrap",
+    "start": 10,
+    "duration": 2,
+    "color": "bg-sky-500",
+    "deps": [4],
+    "assigneeId": "dev-1",
+    "assignee": "Ava Johnson"
+  },
+  {
+    "id": 8,
+    "name": "Environment Config and Secrets Strategy",
+    "start": 11,
+    "duration": 2,
+    "color": "bg-teal-500",
+    "deps": [6],
+    "assigneeId": "dev-4",
+    "assignee": "Liam Patel"
+  },
+  {
+    "id": 10,
+    "name": "PostgreSQL Provisioning",
+    "start": 11,
+    "duration": 2,
+    "color": "bg-green-500",
+    "deps": [9],
+    "assigneeId": "dev-2",
+    "assignee": "Noah Martinez"
+  },
+  {
+    "id": 11,
+    "name": "ORM Integration in NestJS (Prisma/TypeORM)",
+    "start": 13,
+    "duration": 3,
+    "color": "bg-emerald-600",
+    "deps": [6, 10],
+    "assigneeId": "dev-3",
+    "assignee": "Mia Chen"
+  },
+  {
+    "id": 12,
+    "name": "Core Domain Models Implementation",
+    "start": 16,
+    "duration": 3,
+    "color": "bg-emerald-500",
+    "deps": [11],
+    "assigneeId": "dev-4",
+    "assignee": "Liam Patel"
+  },
+  {
+    "id": 13,
+    "name": "Authentication Module (JWT + Refresh)",
+    "start": 16,
+    "duration": 4,
+    "color": "bg-amber-500",
+    "deps": [11],
+    "assigneeId": "dev-1",
+    "assignee": "Ava Johnson"
+  },
+  {
+    "id": 14,
+    "name": "Role-Based Access Control",
+    "start": 20,
+    "duration": 3,
+    "color": "bg-orange-500",
+    "deps": [13],
+    "assigneeId": "dev-2",
+    "assignee": "Noah Martinez"
+  },
+  {
+    "id": 15,
+    "name": "User Management APIs",
+    "start": 20,
+    "duration": 3,
+    "color": "bg-rose-500",
+    "deps": [12, 13],
+    "assigneeId": "dev-3",
+    "assignee": "Mia Chen"
+  },
+  {
+    "id": 16,
+    "name": "File Storage Strategy (S3/local)",
+    "start": 19,
+    "duration": 2,
+    "color": "bg-blue-400",
+    "deps": [8],
+    "assigneeId": "dev-4",
+    "assignee": "Liam Patel"
+  },
+  {
+    "id": 20,
+    "name": "Global Error Handling and Validation",
+    "start": 21,
+    "duration": 2,
+    "color": "bg-red-500",
+    "deps": [6],
+    "assigneeId": "dev-4",
+    "assignee": "Liam Patel"
+  },
+  {
+    "id": 21,
+    "name": "API Documentation (Swagger)",
+    "start": 23,
+    "duration": 2,
+    "color": "bg-violet-400",
+    "deps": [20, 12],
+    "assigneeId": "dev-1",
+    "assignee": "Ava Johnson"
+  },
+  {
+    "id": 17,
+    "name": "Upload APIs in NestJS",
+    "start": 25,
+    "duration": 3,
+    "color": "bg-sky-600",
+    "deps": [16, 13],
+    "assigneeId": "dev-1",
+    "assignee": "Ava Johnson"
+  },
+  {
+    "id": 18,
+    "name": "Email Service Integration",
+    "start": 23,
+    "duration": 2,
+    "color": "bg-cyan-600",
+    "deps": [13],
+    "assigneeId": "dev-2",
+    "assignee": "Noah Martinez"
+  },
+  {
+    "id": 23,
+    "name": "Background Jobs Queue Setup",
+    "start": 23,
+    "duration": 3,
+    "color": "bg-yellow-500",
+    "deps": [6, 10],
+    "assigneeId": "dev-3",
+    "assignee": "Mia Chen"
+  },
+  {
+    "id": 19,
+    "name": "Notification Module (email/in-app)",
+    "start": 26,
+    "duration": 3,
+    "color": "bg-indigo-400",
+    "deps": [18, 12],
+    "assigneeId": "dev-3",
+    "assignee": "Mia Chen"
+  },
+  {
+    "id": 25,
+    "name": "Next.js App Router Structure",
+    "start": 28,
+    "duration": 3,
+    "color": "bg-blue-600",
+    "deps": [5, 3],
+    "assigneeId": "dev-1",
+    "assignee": "Ava Johnson"
+  },
+  {
+    "id": 28,
+    "name": "State Management Setup (React Query/Zustand)",
+    "start": 31,
+    "duration": 2,
+    "color": "bg-teal-600",
+    "deps": [25],
+    "assigneeId": "dev-4",
+    "assignee": "Liam Patel"
+  },
+  {
+    "id": 26,
+    "name": "Design System and Component Library",
+    "start": 31,
+    "duration": 4,
+    "color": "bg-purple-500",
+    "deps": [25, 3],
+    "assigneeId": "dev-2",
+    "assignee": "Noah Martinez"
+  },
+  {
+    "id": 27,
+    "name": "Authentication UI Flows",
+    "start": 31,
+    "duration": 3,
+    "color": "bg-pink-500",
+    "deps": [25, 13],
+    "assigneeId": "dev-3",
+    "assignee": "Mia Chen"
+  },
+  {
+    "id": 29,
+    "name": "API Client Layer and Shared Types",
+    "start": 33,
+    "duration": 2,
+    "color": "bg-cyan-400",
+    "deps": [21, 28],
+    "assigneeId": "dev-1",
+    "assignee": "Ava Johnson"
+  },
+  {
+    "id": 30,
+    "name": "Dashboard Pages Implementation",
+    "start": 35,
+    "duration": 4,
+    "color": "bg-indigo-600",
+    "deps": [26, 29, 27],
+    "assigneeId": "dev-2",
+    "assignee": "Noah Martinez"
+  },
+  {
+    "id": 31,
+    "name": "Core CRUD Feature Pages",
+    "start": 39,
+    "duration": 5,
+    "color": "bg-blue-500",
+    "deps": [30, 15],
+    "assigneeId": "dev-3",
+    "assignee": "Mia Chen"
+  },
+  {
+    "id": 22,
+    "name": "Rate Limiting and Security Hardening",
+    "start": 39,
+    "duration": 3,
+    "color": "bg-red-600",
+    "deps": [13, 20],
+    "assigneeId": "dev-2",
+    "assignee": "Noah Martinez"
+  },
+  {
+    "id": 32,
+    "name": "File Upload UI Integration",
+    "start": 44,
+    "duration": 3,
+    "color": "bg-sky-500",
+    "deps": [17, 31],
+    "assigneeId": "dev-4",
+    "assignee": "Liam Patel"
+  },
+  {
+    "id": 33,
+    "name": "Real-time Updates (WebSocket/SSE)",
+    "start": 39,
+    "duration": 4,
+    "color": "bg-emerald-400",
+    "deps": [19, 30],
+    "assigneeId": "dev-1",
+    "assignee": "Ava Johnson"
+  },
+  {
+    "id": 34,
+    "name": "End-to-End Authorization Tests",
+    "start": 42,
+    "duration": 3,
+    "color": "bg-orange-600",
+    "deps": [14, 27],
+    "assigneeId": "dev-2",
+    "assignee": "Noah Martinez"
+  },
+  {
+    "id": 35,
+    "name": "Backend Unit and Integration Tests",
+    "start": 44,
+    "duration": 5,
+    "color": "bg-green-600",
+    "deps": [15, 20],
+    "assigneeId": "dev-3",
+    "assignee": "Mia Chen"
+  },
+  {
+    "id": 36,
+    "name": "Frontend Unit and Component Tests",
+    "start": 47,
+    "duration": 4,
+    "color": "bg-violet-600",
+    "deps": [30],
+    "assigneeId": "dev-4",
+    "assignee": "Liam Patel"
+  },
+  {
+    "id": 24,
+    "name": "Scheduled Tasks and Cron Workers",
+    "start": 51,
+    "duration": 2,
+    "color": "bg-amber-600",
+    "deps": [23],
+    "assigneeId": "dev-4",
+    "assignee": "Liam Patel"
+  },
+  {
+    "id": 37,
+    "name": "Cross-stack E2E Tests (Playwright/Cypress)",
+    "start": 51,
+    "duration": 4,
+    "color": "bg-rose-600",
+    "deps": [31, 35, 36],
+    "assigneeId": "dev-1",
+    "assignee": "Ava Johnson"
+  },
+  {
+    "id": 38,
+    "name": "CI/CD Pipeline (GitHub Actions)",
+    "start": 51,
+    "duration": 3,
+    "color": "bg-slate-500",
+    "deps": [7, 35, 36],
+    "assigneeId": "dev-2",
+    "assignee": "Noah Martinez"
+  },
+  {
+    "id": 39,
+    "name": "Containerization and Deployment (Docker)",
+    "start": 54,
+    "duration": 3,
+    "color": "bg-gray-600",
+    "deps": [38, 22],
+    "assigneeId": "dev-3",
+    "assignee": "Mia Chen"
+  },
+  {
+    "id": 40,
+    "name": "Production Monitoring and Observability",
+    "start": 57,
+    "duration": 3,
+    "color": "bg-zinc-600",
+    "deps": [39, 24],
+    "assigneeId": "dev-4",
+    "assignee": "Liam Patel"
+  }
+]

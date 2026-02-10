@@ -1,0 +1,108 @@
+/* Gantt Grid Background Pattern */
+.gantt-grid-bg {
+  background-image:
+    linear-gradient(to right, #e2e8f0 1px, transparent 1px),
+    radial-gradient(circle, #cbd5e1 1px, transparent 1px);
+  background-size: 100px 100%, 20px 20px;
+}
+
+/* Task Bar Styles */
+.task-bar {
+  cursor: grab;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Sticky task label color indicator */
+.task-label-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  box-shadow: 0 0 0 1px rgba(148, 163, 184, 0.45);
+}
+
+.task-bar:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+.task-bar:active {
+  cursor: grabbing;
+  transform: scale(0.99);
+}
+
+/* Hover context styles: connected tasks pop, unrelated tasks fade */
+.task-bar-related {
+  opacity: 1 !important;
+  filter: none;
+  z-index: 35 !important;
+}
+
+.task-bar-dimmed {
+  opacity: 0.25 !important;
+  filter: saturate(0.55);
+}
+
+.task-bar-search-target {
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.85), 0 0 16px rgba(59, 130, 246, 0.35) !important;
+  z-index: 45 !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-color: #0f172a;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 100vh;
+  border: 2px solid #f8fafc;
+  /* match bg */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.dark .glass {
+  background: rgba(15, 23, 42, 0.7);
+  /* Slate 900 with opacity */
+}
+
+/* Dark Mode Grid Override */
+.dark .gantt-grid-bg {
+  background-image:
+    linear-gradient(to right, #334155 1px, transparent 1px),
+    radial-gradient(circle, #475569 1px, transparent 1px);
+}
+
+/* Ensure task containers fill parent container height and expand with content */
+#task-labels-list,
+#task-bars-list {
+  min-height: 100%;
+  /* Fill parent container */
+}
+
+#gantt-zoom-content {
+  transform-origin: top left;
+}
