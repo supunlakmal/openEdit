@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://open-edit.netlify.app/sitemap.xml
+Sitemap: https://open-edit.netlify.app/sitemap.txt
