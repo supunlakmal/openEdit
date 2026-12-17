@@ -6,7 +6,8 @@
   <meta name="viewport"
     content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>Apps - Open Edit</title>
-  <meta name="description" content="Open Edit - Privacy-first, serverless tools.">
+  <meta name="description" content="Find Open Edit PDF Tools and Gantt Planner, plus the Hash Calendar and Spreadsheet Live web apps.">
+  <link rel="canonical" href="https://open-edit.netlify.app/apps.html">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 
@@ -223,7 +224,7 @@
 
   <main>
     <header class="header">
-      <a href="#" class="brand">
+      <a href="/" class="brand" aria-label="Open Edit home">
         <div class="brand-mark">#</div>
       </a>
       <h1 class="page-title">Tools</h1>
@@ -231,7 +232,8 @@
     </header>
 
     <div id="apps-grid" class="apps-grid">
-      <div id="loading">Loading tools...</div>
+      <a href="/pdf/" class="app-card"><span class="app-name">PDF Tools</span></a>
+      <a href="/gantt/" class="app-card"><span class="app-name">Gantt Planner</span></a>
     </div>
   </main>
 
@@ -243,7 +245,6 @@
         renderApps(apps);
       } catch (err) {
         console.error('Error fetching apps:', err);
-        document.getElementById('apps-grid').innerHTML = '<p>Failed to load apps.</p>';
       }
     }
 

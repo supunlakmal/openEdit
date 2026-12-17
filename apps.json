@@ -17,10 +17,18 @@
   },
   {
     "name": "PDF",
-    "url": "/pdf",
+    "url": "/pdf/",
     "icon": "fa-solid fa-file-pdf",
     "color": "#ee2b2b",
     "category": "Productivity",
     "tagline": "Simple local PDF tools."
+  },
+  {
+    "name": "Gantt Planner",
+    "url": "/gantt/",
+    "icon": "fa-solid fa-chart-gantt",
+    "color": "#4f46e5",
+    "category": "Productivity",
+    "tagline": "Plan tasks and deadlines on a visual timeline."
   }
 ]
