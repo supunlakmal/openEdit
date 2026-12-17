@@ -2,7 +2,7 @@ FROM caddy:2-alpine
 
 WORKDIR /usr/share/caddy
 
-COPY index.html apps.html apps.json styles.css ./
+COPY index.html apps.html help.html apps.json styles.css ./
 COPY robots.txt sitemap.xml sitemap.txt ./
 COPY pdf/index.html pdf/styles.css pdf/script.js pdf/sw.js pdf/manifest.json pdf/favicon.ico pdf/apple-touch-icon.png ./pdf/
 COPY pdf/icons/ ./pdf/icons/

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Edit User Guide | Merge PDFs, Split PDFs and Plan Tasks</title>
+  <meta name="description" content="Learn how to merge PDF files, extract pages by range, and add tasks and dependencies to an online Gantt chart with Open Edit.">
+  <link rel="canonical" href="https://open-edit.netlify.app/help.html">
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { margin: 0; }
+    main { max-width: 46rem; margin-inline: auto; padding: 2rem 1rem 4rem; line-height: 1.65; }
+    h1, h2 { line-height: 1.3; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-block: 1rem 2rem; }
+    a { text-underline-offset: .2em; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Open Edit navigation"><a href="/">Home</a> <a href="/apps.html">Tool directory</a></nav>
+    <h1>Open Edit User Guide</h1>
+    <nav aria-label="On this page">
+      <a href="#merge-pdfs">Merge PDFs</a>
+      <a href="#split-pdf">Split a PDF</a>
+      <a href="#gantt-chart">Plan a Gantt chart</a>
+    </nav>
+
+    <section id="merge-pdfs">
+      <h2>How to merge PDF files</h2>
+      <ol>
+        <li>Open <a href="/pdf/#merge">Merge PDFs</a> and add two or more PDF files.</li>
+        <li>Reorder or remove pages in the page grid, then enter an output filename.</li>
+        <li>Select <strong>Merge Files</strong> and check the downloaded PDF to confirm the page order.</li>
+      </ol>
+      <p>Your browser processes the selected PDF files locally.</p>
+    </section>
+
+    <section id="split-pdf">
+      <h2>How to extract pages from a PDF</h2>
+      <ol>
+        <li>Open <a href="/pdf/#split">Split PDF</a> and select a PDF file.</li>
+        <li>Choose pages in the preview or type a range such as <code>1-3, 5, 8-10</code>. Leave the range empty to create one output file per page.</li>
+        <li>Select <strong>Split File</strong>, then download the files individually or as a ZIP.</li>
+      </ol>
+      <p>If a range fails, check that every selected page exists in the source PDF.</p>
+    </section>
+
+    <section id="gantt-chart">
+      <h2>How to plan tasks on a Gantt chart</h2>
+      <ol>
+        <li>Open <a href="/gantt/">Gantt Planner</a> to explore the sample project.</li>
+        <li>Choose <strong>New Task</strong> and enter the task name, start date, and duration.</li>
+        <li>To link it to an earlier task, enter that task’s ID in the dependencies field. Separate multiple IDs with commas.</li>
+        <li>Choose <strong>Save Changes</strong> to see the task on the timeline.</li>
+      </ol>
+      <p>The sample planner keeps edits in the current page session. Reloading restores the sample project.</p>
+    </section>
+  </main>
+</body>
+</html>
