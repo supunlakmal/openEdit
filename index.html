@@ -25,6 +25,8 @@
 
 <body>
   <div class="app">
+    <script type="module" async src="./modules/privos.js" data-privos-banner="openedit"
+      data-description="Bring documents, calendars and everyday tools together in a private browser desktop."></script>
     <!-- Navigation -->
     <header class="topbar glass">
       <div class="max-width-container topbar-content">
@@ -39,13 +41,9 @@
           </button>
 
           <div class="app-launcher-container">
-            <button id="app-launcher-btn" type="button" class="icon-btn" aria-label="Open Edit Apps"
-              aria-expanded="false">
+            <a id="app-launcher-btn" class="icon-btn" aria-label="Open Edit Apps" href="./apps.html">
               <i class="fa-solid fa-grip"></i>
-            </button>
-            <div id="app-launcher-menu" class="app-launcher-menu hidden">
-              <!-- Content injected by JS -->
-            </div>
+            </a>
           </div>
         </div>
       </div>
@@ -181,11 +179,13 @@
 
   <!-- Scripts -->
   <script type="module">
-    import { AppLauncher } from './modules/app_launcher.js';
-
-    // Initialize App Launcher
+    import { promote } from "./modules/privos.js";
+    promote({
+      source: "openedit", controls: ".hero-content"
+    });
+  </script>
+  <script type="module">
     document.addEventListener('DOMContentLoaded', () => {
-      new AppLauncher();
 
       // Theme Manager
       const themeBtn = document.getElementById('theme-toggle');
@@ -210,8 +210,8 @@
         } else {
           document.body.setAttribute('data-theme', 'dark');
           localStorage.setItem('theme', 'dark');
-          icon.classList.replace('fa-moon', 'fa-sun;
- }
+          icon.classList.replace('fa-moon', 'fa-sun');
+        }
       });
     });
   </script>

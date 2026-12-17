@@ -36,7 +36,10 @@
 </head>
 
 <body
-  class="bg-slate-50 dark:bg-slate-950 dark:text-slate-100 font-sans h-screen flex overflow-hidden selection:bg-indigo-100 selection:text-indigo-700">
+  class="bg-slate-50 dark:bg-slate-950 dark:text-slate-100 font-sans h-screen flex flex-col overflow-hidden selection:bg-indigo-100 selection:text-indigo-700">
+  <script type="module" async src="../modules/privos.js" data-privos-banner="openedit-gantt"
+    data-description="Turn your project tasks into a checklist in PrivOS."></script>
+  <div class="flex flex-1 min-h-0">
 
   <!-- SIDEBAR (Left) -->
   <aside
@@ -199,6 +202,7 @@
       </div>
     </div>
   </main>
+  </div>
 
   <!-- MODAL -->
   <div id="task-modal"
@@ -317,6 +321,7 @@
 
 
   <script src="script.js"></script>
+  <script type="module" src="../modules/privos-gantt.js"></script>
 </body>
 
 </html>
